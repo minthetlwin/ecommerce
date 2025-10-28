@@ -1,0 +1,11 @@
+services:
+  backend:
+    build: .
+    container_name: backend-server-ecommerce
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    command: npm run dev
